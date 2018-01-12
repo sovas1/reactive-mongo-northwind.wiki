@@ -9,4 +9,4 @@
 1. `docker start mongo`
 2. `docker start app`
 
-If you're using virtualBox don't forget to enable [port forwarding](https://www.howtogeek.com/122641/how-to-forward-ports-to-a-virtual-machine-and-use-it-as-a-server/) on 8080 & 27017.
+If you're using virtualBox and want to have access to containers from host machine don't forget to enable [port forwarding](https://www.howtogeek.com/122641/how-to-forward-ports-to-a-virtual-machine-and-use-it-as-a-server/) on 8080 & 27017.
